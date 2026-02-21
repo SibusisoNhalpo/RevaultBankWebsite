@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RevaultBank | The Future of Banking</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">Revault<span>Bank</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#join" class="nav-link">Join Us</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero split-hero">
+  <div class="hero-text">
+    <h1>Welcome to <span>RevaultBank</span></h1>
+    <p>The future of secure, smart, and seamless banking.</p>
+    <div class="hero-buttons">
+      <a href="#join" class="btn primary-btn">Join Us</a>
+      <a href="assets/Revault_Bank_Terms_and_Conditions.pdf" class="btn secondary-btn" download>Download Terms</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="assets/gif.jpg" alt="RevaultBank app advertisement" />
+  </div>
+</section>
+
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>What We Offer</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Digital Accounts</h3>
+        <p>Open futuristic accounts with instant access and AI-driven insights.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Investments</h3>
+        <p>Invest with data-powered tools designed to grow your wealth securely.</p>
+      </div>
+      <div class="card">
+        <h3>24/7 Support</h3>
+        <p>Our intelligent chat and human team are always available to assist you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us Section -->
+  <section id="join" class="join">
+    <h2>Join RevaultBank Today</h2>
+    <p>Step into the future of banking. Create your account in just minutes.</p>
+    <button class="btn join-btn" onclick="showJoinForm()">Get Started</button>
+
+    <form id="joinForm" class="hidden">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="password" placeholder="Create Password" required />
+      <button type="submit" class="btn primary-btn">Submit</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you. Reach out for support or inquiries.</p>
+    <div class="contact-info">
+      <p>Email: support@revaultbank.com</p>
+      <p>Phone: +27 11 234 5678</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 RevaultBank. All rights reserved.</p>
+  </footer>
+  <canvas id="particleCanvas"></canvas>
+  <div id="progress-bar"></div>
+
+<!-- Futuristic Cursor -->
+<div class="cursor"></div>
+<div class="cursor-trail"></div>
+<canvas id="cursorParticles"></canvas>
+
+
+</body>
+</html>
